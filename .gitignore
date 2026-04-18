@@ -1,0 +1,29 @@
+# Secrets
+.env
+
+# Databases
+*.db
+
+# MLflow
+mlruns/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (optional - comment out if you want data tracked)
+# data/
