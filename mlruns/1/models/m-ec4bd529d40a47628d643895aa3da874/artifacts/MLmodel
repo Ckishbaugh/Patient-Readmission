@@ -1,0 +1,24 @@
+artifact_path: file:C:/Users/Carver/OneDrive/Desktop/All_folders_here/Analysis & Modeling
+  Projects MAIN/patient-readmission/mlruns/1/models/m-ec4bd529d40a47628d643895aa3da874/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.1
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.2
+    skops_trusted_types: null
+mlflow_version: 3.11.1
+model_id: m-ec4bd529d40a47628d643895aa3da874
+model_size_bytes: 1846
+model_uuid: m-ec4bd529d40a47628d643895aa3da874
+prompts: null
+run_id: a8aff70792314adc89890fd1a0a7e8dd
+utc_time_created: '2026-04-12 21:07:42.751182'

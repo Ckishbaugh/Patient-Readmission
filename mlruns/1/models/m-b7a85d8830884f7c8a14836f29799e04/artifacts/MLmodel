@@ -1,0 +1,23 @@
+artifact_path: file:C:/Users/Carver/OneDrive/Desktop/All_folders_here/Analysis & Modeling
+  Projects MAIN/patient-readmission/mlruns/1/models/m-b7a85d8830884f7c8a14836f29799e04/artifacts
+flavors:
+  python_function:
+    data: model.ubj
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.xgboost
+    python_version: 3.13.1
+  xgboost:
+    code: null
+    data: model.ubj
+    model_class: xgboost.sklearn.XGBClassifier
+    model_format: ubj
+    xgb_version: 3.2.0
+mlflow_version: 3.11.1
+model_id: m-b7a85d8830884f7c8a14836f29799e04
+model_size_bytes: 1037957
+model_uuid: m-b7a85d8830884f7c8a14836f29799e04
+prompts: null
+run_id: 3f94b15e8d05422294d90854de80a926
+utc_time_created: '2026-04-12 21:07:24.657277'
